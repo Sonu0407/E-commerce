@@ -1,0 +1,445 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+}
+
+.nav-bar {
+    background-color: #0f1111;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    font-size: 0.80rem;
+    height: 60px;
+}
+.logo img {
+    height: 60px;
+    background-size: cover;
+}
+.add {
+    color: white;
+}
+.add-one {
+    color: #CCCCCC;
+    margin-left: 19px;
+}
+.add-two {
+    margin-left: 5px;
+    margin-top: 5px;
+    font-size: 0.90rem;
+}
+.add-icon {
+    display: flex;
+    font-weight: 700;
+}
+.add-icon i {
+    font-size: 1.2rem;
+}
+/* styling search-bar */
+.search-bar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f8bd19;
+    border-radius: 5px;
+}
+.search-content {
+    background-color: #dedede;
+    color: hsl(180, 1%, 42%);
+    height: 44px;
+    width: 60px;
+    text-align: center;
+    border-radius: 5px 0 0 5px;
+}
+.search-input {
+    color: #696c6c;
+    width: 700px;
+    height: 44px;
+}
+.search-icon {
+    padding: 0 10px 0 10px;
+    font-size: 1.4rem;
+}
+/* styling sign in bar */
+.sign-bar {
+    color: white;
+}
+.sign-dropdown {
+    display: flex;
+    font-weight: bolder;
+    font-size: 0.90rem;
+}
+.sign-dropdown select {
+   appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+
+  background-color: transparent;
+  border: none;
+  outline: none;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  padding-right: 18px; /* space for arrow */
+
+  /* small white arrow, clearly visible on dark bg */
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' fill='white' viewBox='0 0 24 24'><path d='M7 10l5 5 5-5z'/></svg>");
+  background-repeat: no-repeat;
+  background-position: right center;
+  background-size: 20px;
+}
+/* styling order nav */
+.nav-orders {
+    color: white;
+}
+.nav-orders span {
+    font-weight: bolder;
+    font-size: 0.90rem;
+}
+/* styling nav cart */
+.nav-cart {
+    display: flex;
+    align-items: flex-end;
+    color: white;
+    font-size: 0.90rem;
+    font-weight: bolder;
+}
+.nav-cart p {
+    padding-left: 2px;
+}
+.cart-icon i {
+    font-size: 2.1rem;
+}
+/* styling layer1 */
+.layer1 {
+    font-size: 0.90rem;
+    font-weight: bolder;
+    background-color: #232f3e;
+    color: white;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+.menu-bar {
+    display: flex;
+    gap: 20px;
+}
+.menu-icon i {
+    position: relative;
+    font-size: 1.3rem;
+    margin-left: 20px;
+}
+.menu-all {
+    position: absolute;
+    font-size: 1rem;
+    padding-left: 5px; 
+}
+.menu-list1 {
+    margin-left: 20px
+}
+/* styling hero section */
+.hero-img img{
+    position: relative;
+    width: 100%;
+}
+.hero-two {
+    width: 1487px;
+    background-color: white;
+    position: absolute;
+    top: 370px;
+    text-align: center;
+    left: 13px;
+}
+.hero-two p {
+    font-size: 0.90rem;
+    padding: 12px 10px;
+}
+.hero-two a {
+    text-decoration: none;
+    color: rgb(12, 107, 139)
+}
+/* styling boxs-bar */
+.boxs-bar {
+    font-size: 1.4rem;
+    font-weight: bold;
+    background-color: rgb(255, 255, 255);
+    height: 400px;
+    width: 350px;
+    position: absolute;
+    top: 435px;
+    left: 15px;
+}
+.box1 {
+    padding: 15px 18px;
+}
+.box1-img img {
+    height: 310px;
+    width: 314px;
+    padding-bottom: 10px;
+}
+.box1 p {
+    margin-bottom: 10px;
+}
+.box1 span {
+    font-size: 0.82rem;
+}
+.box2 {
+    left: 1px;
+}
+/* styling background image two */
+.white-img {
+    background-color: #dfe7e7;
+    height: 2560px;
+}
+/* styling four-boxs part */
+.four-boxs-bar {
+    left: 392px;
+    padding: 15px 18px;
+}
+
+.top {
+    position: absolute;
+}
+.bottom {
+   position: absolute;
+   top: 365px;
+    display: flex;
+    align-items: end;
+    font-size: 0.82rem;
+}
+
+.four-box-img img {
+    height: 120px;
+    width: 42%;
+    display: flex;
+}
+.four-box-img1 {
+    position: absolute;
+    top: 60px;
+    left: 20px;
+}
+.four-box-img2 {
+    position: absolute;
+    top: 60px;
+    left: 184px;
+}
+.four-box-img3 {
+    position: absolute;
+    top: 225px;
+    left: 20px;
+}
+.four-box-img4 {
+    position: absolute;
+    top: 225px;
+    left: 184px;
+}
+/* styling four-box2 */
+.four-box2 {
+    top: 1px;
+    left: 379px;
+}
+
+/* styling four-box3 */
+.four-box3 {
+    left: 758px;
+    top: 1px;
+}
+
+/* styling four-box4 */
+.four-box4 {
+    top: 870px;
+}
+/* styling four-box5 */
+.four-box5 {
+    top: 870px;
+    left: 772px;
+}
+
+/* styling four-box6 */
+.four-box6 {
+    top: 870px;
+    left: 1150px;
+}
+
+/* styling all_products */
+.all-products {
+    background-color: white;
+    padding: 20px 10px;
+    height: 300px;
+    position: absolute;
+    top: 1300px;
+    left: 15px;
+}
+.all-products1 p {
+    font-size: 1.4rem;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+.all-products-img {
+    display: flex;
+    gap: 26px;
+}
+/* styling all-products */
+.all-products2 {
+    top: 330px;
+    left: 1px;
+}
+
+.all-products2 p {
+    font-size: 1.4rem;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.expand {
+    width: 304px;
+}
+/* styling four-box-layer-three */
+.four-box7 {
+    top: 1964px;
+    left: 17px;
+}
+.four-box8 {
+    top: 1964px;
+    left: 394px;
+}
+.four-box9 {
+    top: 1964px;
+    left: 772px;
+}
+.four-box10 {
+    top: 1964px;
+    left: 1150px;
+}
+/* styling all-products3 */
+.all-products3 {
+    top: 1100px;
+    left: 1px;
+    display: flexbox;
+}
+.all-products-img3 {
+    display: flex;
+    gap: 41px;
+}
+.all-products3 p {
+    font-size: 1.4rem;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+/* styling all-products4 */
+.all-products4 {
+    top: 335px;
+    left: 1px;
+}
+
+.all-products4 p {
+    font-size: 1.4rem;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+/* styling  footer layer-one */
+.last-layer {
+    position: absolute;
+    top: 3068px;
+    width: 100%;
+    text-align: center;
+    background-color: white;
+    height: 200px;
+    width: 100%;
+
+}
+.last-one {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-top: 2px solid #CCCCCC;
+    border-bottom: 2px solid #CCCCCC;
+}
+.sign-in {
+    margin-top: 50px;
+    margin-bottom: 60px;
+}
+.sign-in p {
+    font-size: 1.5rem;
+    font-weight: bolder;
+}
+.sign-in-button button {
+    border: none;
+    border-radius: 15px;
+    width: 240px;
+    margin-top: 5px;
+    background-color: #fdc837;
+    padding: 8px 11px;
+}
+.sign-in span {
+    font-size: 0.70rem;
+}
+.sign-in span a {
+    color: rgb(24, 129, 164)
+}
+/* styling back-to-top last-layer-two */
+.back-to-top {
+    background-color: #33465c;
+    color:  #e3e3e3;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+.last-layer-two {
+    font-size: 0.78rem;
+    font-weight: 500;
+}
+/* styling last-layer-three */
+.last-layer-three {
+    background-color: #232f3e;
+    color: white;
+    padding-top: 50px;
+}
+.list {
+    height: 450px;
+    display: flex;
+    justify-content: space-evenly;
+    text-align: left;
+}
+.list ul h3 {
+    padding-bottom: 15px;
+    margin-left: 5px;
+    font-size: 1rem;
+}
+.list ul li {
+    list-style: none;
+    padding: 5px;
+    font-size: 0.90rem;
+    color: #dddddd;
+}
+/* styling end section */
+.end-section {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+    border-top: 0.1px solid #CCCCCC;
+}
+.amazon-logo img {
+    height: 70px;
+    width: 105px;
+    margin-top: 14px;
+    margin-right: 80px;
+}
+.end-section button {
+    height: 30px;
+    width: 150px;
+    background: transparent;
+    color: #dddddd;
+    border: 1px solid #dddddd;
+    text-align: center;
+}
+.copy-right {
+    padding: 20px 10px;
+}
